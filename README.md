@@ -5,7 +5,7 @@
   <a href="mailto:ph.tolksdorf@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
-📊 Analista de KPIs em operações de campo de telecom, em Goiânia. Trabalho entre dados e automação: pego processo manual repetido em planilha e transformo em painel, script ou web app.
+📊 Analista de KPIs em operações de campo de telecom, em Aparecida de Goiânia. Trabalho entre dados e automação: pego processo manual repetido em planilha e transformo em painel, script ou web app.
 
 ⚙️ Desenvolvo automações e web apps em **Google Apps Script (JavaScript)** para transformar planilhas em ferramentas de trabalho.
 
